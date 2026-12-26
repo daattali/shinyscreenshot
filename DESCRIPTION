@@ -26,6 +26,7 @@ Imports:
     shiny (>= 1.0.0),
     uuid
 Suggests:
+    testthat (>= 3.2.0),
     timevis
 License: MIT + file LICENSE
 Encoding: UTF-8
