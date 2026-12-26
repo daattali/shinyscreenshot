@@ -2,7 +2,7 @@
 % Please edit documentation in R/runExample.R
 \name{runExample}
 \alias{runExample}
-\title{Run shinyscreenshot example}
+\title{Run shinyscreenshot example [DEPRECATED]}
 \usage{
 runExample()
 }
@@ -11,5 +11,9 @@ Launch an example Shiny app that shows how easy it is to take screenshots
 with \code{shinyscreenshot}.\cr\cr
 The demo app is also
 \href{https://daattali.com/shiny/shinyscreenshot-demo/}{available online}
-to experiment with.
+to experiment with.\cr\cr
+\strong{Deprecation Notice:} This function is no longer required since Shiny version
+1.8.1 (March 2024). This function will be removed in a future release of \{shinyscreenshot\}.
+You can use \code{shiny::runExample("demo", package = "shinyscreenshot")} instead of
+\code{shinyscreenshot::runExample()}.
 }

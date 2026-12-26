@@ -1,5 +1,6 @@
 # Unreleased
 
+- **DEPRECATION NOTICE** The `runExample()` function is no longer required since {shiny} version 1.8.1 (March 2024). You can now use `shiny::runExample("demo", package = "shinyscreenshot")` instead of `shinyscreenshot::runExample()`.
 - Fix the demo app so that the images get included in the screenshot
 
 # shinyscreenshot 0.2.1 (2023-08-19)
